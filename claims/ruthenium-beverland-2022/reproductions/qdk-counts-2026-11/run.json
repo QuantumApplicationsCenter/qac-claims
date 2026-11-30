@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "reproduction_id": "qdk-counts-2026-11",
+  "executed_at": "2026-11-30T04:13:26+00:00",
+  "executed_by": {
+    "name": "Mahnoor Khan",
+    "github": "mahnoor-k",
+    "automation": "Codex-assisted execution"
+  },
+  "host": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "machine": "AMD64"
+  },
+  "duration_seconds": 39.44,
+  "python": "3.10.22",
+  "lockfile": "requirements.lock.txt",
+  "entrypoint": "notebook.ipynb",
+  "entrypoint_sha256": "11b402fe9ac36fb3d0692ae9c444bf2d261c869763c8e63900b340157558cc34",
+  "results_sha256": "e0062b9cec9ffa213d25d5ac6e0958eacde6d8e13ba5d18b53c588853428d7e1",
+  "lockfile_sha256": "f336c2c8307f0fa476c279d87194085be993fe8e09f008b067983155b7ea4587",
+  "command": "C:\\Users\\mahno\\Documents\\Codex\\2026-11-16\\https-docs-google-com-document-d\\work\\ruthenium-step3\\.venv\\Scripts\\python.exe -m jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=3600 --ExecutePreprocessor.kernel_name=python3 --output executed.ipynb notebook.ipynb"
+}

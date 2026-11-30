@@ -67,7 +67,6 @@
             "type": "string"
           },
           "required": [
-            "qdk-chemistry",
             "qdk"
           ]
         }
@@ -76,11 +75,6 @@
     "inputs": {
       "type": "object",
       "additionalProperties": false,
-      "required": [
-        "hamiltonian",
-        "target_precision_hartree",
-        "trial_state"
-      ],
       "properties": {
         "hamiltonian": {
           "type": "object",
@@ -135,14 +129,49 @@
         },
         "trial_state": {
           "type": "string"
+        },
+        "published_logical_counts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "source_url",
+            "locator",
+            "counts"
+          ],
+          "properties": {
+            "source_url": {
+              "type": "string",
+              "pattern": "^https://"
+            },
+            "locator": {
+              "type": "string",
+              "minLength": 3
+            },
+            "counts": {
+              "$ref": "#/properties/logical"
+            }
+          }
         }
-      }
+      },
+      "oneOf": [
+        {
+          "required": [
+            "hamiltonian",
+            "target_precision_hartree",
+            "trial_state"
+          ]
+        },
+        {
+          "required": [
+            "published_logical_counts"
+          ]
+        }
+      ]
     },
     "logical": {
       "type": "object",
       "additionalProperties": false,
       "required": [
-        "walk_steps",
         "num_qubits",
         "t_count",
         "rotation_count",
@@ -238,6 +267,11 @@
               "measurement_time_ns": {
                 "type": "number",
                 "exclusiveMinimum": 0
+              },
+              "t_gate_error_rate": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 1
               }
             }
           },
@@ -311,6 +345,30 @@
           }
         }
       }
+    },
+    "compiled_logical": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "num_qubits",
+        "logical_depth",
+        "t_count"
+      ],
+      "properties": {
+        "num_qubits": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "logical_depth": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "t_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "description": "Calculated post-PSSPC counts, distinct from the supplied pre-compilation logical counts."
     }
   }
 }

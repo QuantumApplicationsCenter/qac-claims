@@ -1,0 +1,666 @@
+{
+  "schema_version": "1.0",
+  "id": "ruthenium-beverland-2022",
+  "title": "Ruthenium catalyst resource estimate via double-factorized qubitization (Beverland et al., 2022)",
+  "short_title": "Ruthenium resource estimate (Beverland 2022)",
+  "headline": "A ruthenium catalyst energy calculation could require about 1.9 million physical qubits running for about a month under the paper's faster, lower-error gate-based model.",
+  "claim_type": "literature_resource_estimate",
+  "domain": "quantum_chemistry",
+  "taxonomy": "application",
+  "source": {
+    "type": "preprint",
+    "title": "Assessing requirements to scale to practical quantum advantage",
+    "authors": [
+      "M. E. Beverland",
+      "P. Murali",
+      "M. Troyer",
+      "K. M. Svore",
+      "T. Hoefler",
+      "V. Kliuchnikov",
+      "G. H. Low",
+      "M. Soeken",
+      "A. Sundaram",
+      "A. Vaschillo"
+    ],
+    "author_list_complete": true,
+    "year": 2022,
+    "arxiv": "2211.07629v1",
+    "url": "https://arxiv.org/abs/2211.07629v1"
+  },
+  "assertion": {
+    "what_is_claimed": "The energy of Complex XVIII of a ruthenium carbon-fixation catalyst can be estimated to 1 mHa using double-factorized qubitization. Table I gives 2740 logical qubits, at least 4.1e11 logical steps and 5.4e11 T states. Table IV gives physical costs under different hardware models; the headline uses the gate-based nanosecond/10^-4 case.",
+    "workload": {
+      "system": "Ruthenium carbon-fixation catalyst, Complex XVIII",
+      "target_observable": "energy",
+      "target_precision": {
+        "value": 0.001,
+        "unit": "hartree",
+        "locator": "Sec. III.1"
+      }
+    },
+    "method": "Double-factorized qubitization and phase estimation; PSSPC compilation to the planar quantum ISA",
+    "architecture_assumed": "Gate-based physical qubits, surface-code protection and T-state distillation; four timing/error scenarios from Table II"
+  },
+  "assumptions_as_reported": {
+    "target_precision": {
+      "value": 0.001,
+      "unit": "hartree",
+      "locator": "Sec. III.1, quantum chemistry"
+    },
+    "total_error_budget": {
+      "value": 0.01,
+      "unit": "dimensionless",
+      "locator": "Appendix F, Quantum chemistry"
+    },
+    "budget_partition": {
+      "value": "Equal allocations to logical errors, distillation and rotation synthesis",
+      "locator": "Appendix E, Eq. (10) and surrounding text"
+    },
+    "logical_steps": {
+      "value": 410000000000,
+      "unit": "count",
+      "locator": "Table I, quantum chemistry row",
+      "qualifier": "lower_bound",
+      "note": "Rounded minimum logical time steps, C_min."
+    },
+    "appendix_f_t_states": {
+      "value": 544000000000,
+      "unit": "count",
+      "locator": "Appendix F, Quantum chemistry",
+      "qualifier": "rounded"
+    },
+    "appendix_f_physical_qubits": {
+      "value": 1860000,
+      "unit": "count",
+      "locator": "Appendix F, Quantum chemistry, (ns, 10^-4) example",
+      "qualifier": "rounded"
+    },
+    "appendix_f_runtime": {
+      "value": "one month and one day",
+      "locator": "Appendix F, Quantum chemistry, (ns, 10^-4) example"
+    },
+    "qir_counts": {
+      "value": "1318 qubits; 5.53e7 T gates; 2.06e8 rotations; rotation depth 2.05e8; 1.35e11 Toffolis; 1.37e9 measurements",
+      "locator": "Appendix F, Quantum chemistry"
+    },
+    "microsecond_hardware": {
+      "value": "100 microsecond gates and measurements; Clifford errors 10^-3 or 10^-4; non-Clifford errors 10^-6",
+      "locator": "Table II, first two gate-based rows"
+    },
+    "nanosecond_hardware": {
+      "value": "50 ns gates and 100 ns measurements; Clifford and non-Clifford errors both 10^-3 or both 10^-4",
+      "locator": "Table II, nanosecond gate-based rows"
+    },
+    "noise_and_control": {
+      "value": "Uniform independent physical and logical noise; efficient classical processing; negligible synthesis transport overhead; smooth T-state consumption",
+      "locator": "Appendix G"
+    },
+    "sampling_scope": {
+      "value": "Costs for executing the algorithm; repeated sampling is not included",
+      "locator": "Appendix F, opening paragraphs"
+    },
+    "compilation": {
+      "value": "Parallel Synthesis Sequential Pauli Computation (PSSPC) with planar quantum ISA and surface-code error correction for gate-based qubits",
+      "locator": "Sec. III.2; Appendices B and D"
+    },
+    "reported_gate_us_e3_label": {
+      "value": "Microsecond, error 10^-3",
+      "locator": "Table IV, quantum chemistry, Microsecond, error 10^-3 gate-based row"
+    },
+    "reported_gate_us_e3_physical_qubits": {
+      "value": 6400000,
+      "unit": "count",
+      "locator": "Table IV, quantum chemistry, Microsecond, error 10^-3 gate-based row",
+      "qualifier": "rounded"
+    },
+    "reported_gate_us_e3_code_distance": {
+      "value": 33,
+      "unit": "count",
+      "locator": "Table IV, quantum chemistry, Microsecond, error 10^-3 gate-based row"
+    },
+    "reported_gate_us_e3_factories": {
+      "value": 15,
+      "unit": "count",
+      "locator": "Table IV, quantum chemistry, Microsecond, error 10^-3 gate-based row"
+    },
+    "reported_gate_us_e3_runtime": {
+      "value": "260 years",
+      "locator": "Table IV, quantum chemistry, Microsecond, error 10^-3 gate-based row"
+    },
+    "reported_gate_us_e4_label": {
+      "value": "Microsecond, error 10^-4",
+      "locator": "Table IV, quantum chemistry, Microsecond, error 10^-4 gate-based row"
+    },
+    "reported_gate_us_e4_physical_qubits": {
+      "value": 1600000,
+      "unit": "count",
+      "locator": "Table IV, quantum chemistry, Microsecond, error 10^-4 gate-based row",
+      "qualifier": "rounded"
+    },
+    "reported_gate_us_e4_code_distance": {
+      "value": 17,
+      "unit": "count",
+      "locator": "Table IV, quantum chemistry, Microsecond, error 10^-4 gate-based row"
+    },
+    "reported_gate_us_e4_factories": {
+      "value": 14,
+      "unit": "count",
+      "locator": "Table IV, quantum chemistry, Microsecond, error 10^-4 gate-based row"
+    },
+    "reported_gate_us_e4_runtime": {
+      "value": "130 years",
+      "locator": "Table IV, quantum chemistry, Microsecond, error 10^-4 gate-based row"
+    },
+    "reported_gate_ns_e3_label": {
+      "value": "Nanosecond, error 10^-3",
+      "locator": "Table IV, quantum chemistry, Nanosecond, error 10^-3 gate-based row"
+    },
+    "reported_gate_ns_e3_physical_qubits": {
+      "value": 6900000,
+      "unit": "count",
+      "locator": "Table IV, quantum chemistry, Nanosecond, error 10^-3 gate-based row",
+      "qualifier": "rounded"
+    },
+    "reported_gate_ns_e3_code_distance": {
+      "value": 33,
+      "unit": "count",
+      "locator": "Table IV, quantum chemistry, Nanosecond, error 10^-3 gate-based row"
+    },
+    "reported_gate_ns_e3_factories": {
+      "value": 17,
+      "unit": "count",
+      "locator": "Table IV, quantum chemistry, Nanosecond, error 10^-3 gate-based row"
+    },
+    "reported_gate_ns_e3_runtime": {
+      "value": "2.0 months",
+      "locator": "Table IV, quantum chemistry, Nanosecond, error 10^-3 gate-based row"
+    },
+    "reported_gate_ns_e4_label": {
+      "value": "Nanosecond, error 10^-4",
+      "locator": "Table IV, quantum chemistry, Nanosecond, error 10^-4 gate-based row"
+    },
+    "reported_gate_ns_e4_physical_qubits": {
+      "value": 1900000,
+      "unit": "count",
+      "locator": "Table IV, quantum chemistry, Nanosecond, error 10^-4 gate-based row",
+      "qualifier": "rounded"
+    },
+    "reported_gate_ns_e4_code_distance": {
+      "value": 17,
+      "unit": "count",
+      "locator": "Table IV, quantum chemistry, Nanosecond, error 10^-4 gate-based row"
+    },
+    "reported_gate_ns_e4_factories": {
+      "value": 17,
+      "unit": "count",
+      "locator": "Table IV, quantum chemistry, Nanosecond, error 10^-4 gate-based row"
+    },
+    "reported_gate_ns_e4_runtime": {
+      "value": "1.0 month",
+      "locator": "Table IV, quantum chemistry, Nanosecond, error 10^-4 gate-based row"
+    }
+  },
+  "assessment": {
+    "reproduction_status": "partially_reproduced",
+    "summary_plain": "Using the published pre-compilation counts, the packaged estimator calculates 2,740 compiled logical qubits and 5.45 × 10¹¹ T states. The headline hardware case needs 1.86 million physical qubits and 32.4 days. This checks the Azure-compatible QDK interface; it does not rebuild the chemistry circuit or test the newer QRE engine.",
+    "what_this_shows": [
+      "The packaged estimator reproduces the compiled qubit count and selects the reported code distances and T-factory counts in every tested gate-based scenario.",
+      "Physical costs and compiled counts are close to the published rounded targets when the paper's pre-compilation counts are supplied."
+    ],
+    "what_this_does_not_show": [
+      "The molecular integrals, factorization and pre-compilation gate counts were not independently rebuilt.",
+      "The newer qdk.qre engine and Majorana scenarios were not tested.",
+      "This does not establish chemical accuracy, state-preparation success, repeated-sampling cost or current classical intractability."
+    ],
+    "findings": [
+      {
+        "aspect": "logical_qubits",
+        "verdict": "matches",
+        "note": "Post-PSSPC qubit count matches Table I; input circuit width is a separate supplied quantity."
+      },
+      {
+        "aspect": "t_count",
+        "verdict": "within_factor",
+        "note": "Compiled T-state count is close to the rounded Table I value; raw T gates are not the comparison target."
+      },
+      {
+        "aspect": "physical_qubits",
+        "verdict": "within_factor",
+        "note": "All tested gate-based qubit totals are close to the Table IV targets; small gaps remain and their causes are not fully isolated."
+      },
+      {
+        "aspect": "runtime_seconds",
+        "verdict": "within_factor",
+        "note": "Runtime is close to the approximate reported duration. The headline numeric ratio uses an explicitly declared month-to-seconds convention."
+      },
+      {
+        "aspect": "code_distance",
+        "verdict": "matches",
+        "note": "The estimator selects the reported distance in each gate-based case; it is not imposed."
+      }
+    ],
+    "classical_status": "unknown",
+    "classical_status_note": "No assessment of current classical solvability was performed in this resource-costing reproduction."
+  },
+  "review": {
+    "prepared_by": [
+      {
+        "name": "Mahnoor Khan",
+        "affiliation": "PlexTech",
+        "github": "mahnoor-k"
+      },
+      {
+        "name": "Stella",
+        "affiliation": "PlexTech"
+      }
+    ],
+    "reviewed_by": [],
+    "approved_by": [],
+    "information_cutoff": "2026-11-26"
+  },
+  "publication": {
+    "status": "review"
+  },
+  "links": [
+    {
+      "label": "Source paper",
+      "url": "https://arxiv.org/abs/2211.07629v1"
+    },
+    {
+      "label": "Issue",
+      "url": "https://github.com/QuantumApplicationsCenter/qac-claims/issues/6"
+    },
+    {
+      "label": "QDK estimator source",
+      "url": "https://github.com/microsoft/qdk"
+    }
+  ],
+  "reported": {
+    "figures": {
+      "logical_qubits": {
+        "value": 2740,
+        "unit": "count",
+        "locator": "Table I, quantum chemistry row"
+      },
+      "t_count": {
+        "value": 540000000000,
+        "unit": "count",
+        "locator": "Table I, quantum chemistry row",
+        "qualifier": "rounded"
+      },
+      "physical_qubits": {
+        "value": 1900000,
+        "unit": "count",
+        "locator": "Table IV, quantum chemistry, (ns, 10^-4) gate-based row",
+        "qualifier": "rounded"
+      },
+      "runtime_seconds": {
+        "value": 2592000,
+        "unit": "seconds",
+        "locator": "Table IV, quantum chemistry, (ns, 10^-4) gate-based row",
+        "qualifier": "approximate",
+        "note": "Reported as 1.0 month. Converted using a 30-day month solely for comparison; this is not a source-reported exact duration."
+      },
+      "code_distance": {
+        "value": 17,
+        "unit": "count",
+        "locator": "Table IV, quantum chemistry, (ns, 10^-4) gate-based row"
+      }
+    },
+    "notes": [
+      "Headline physical figures use the nanosecond gate-based model with Clifford and T error rates of 10^-4.",
+      "Other gate-based reported figures, factory counts and logical steps are stored with locators in claim.yaml assumptions_as_reported because the current estimate schema has a single headline figure per aspect.",
+      "Appendix F reports 5.44 x 10^11 T states, 1.86 million physical qubits and one month and one day for the detailed nanosecond/10^-4 example. These are recorded separately from the rounded Table I and IV targets."
+    ]
+  },
+  "reproductions": [
+    {
+      "id": "qdk-counts-2026-11",
+      "tool": {
+        "name": "QDK Azure-compatible resource estimator",
+        "role": "Compile supplied Appendix F counts with PSSPC and cost the resulting application using the packaged Azure-compatible estimator interface; do not rebuild the chemistry circuit.",
+        "url": "https://github.com/microsoft/qdk"
+      },
+      "headline_scenario": "gate-ns-e4",
+      "scenarios": {
+        "gate-us-e3": {
+          "label": "Microsecond gates, higher Clifford error",
+          "description": "Paper's slower gate-based model with higher Clifford error and improved T-gate fidelity; distances and factories are selected by the estimator."
+        },
+        "gate-us-e4": {
+          "label": "Microsecond gates, lower Clifford error",
+          "description": "Paper's slower gate-based model with lower Clifford error and improved T-gate fidelity; distances and factories are selected by the estimator."
+        },
+        "gate-ns-e3": {
+          "label": "Nanosecond gates, higher physical error",
+          "description": "Paper's faster gate-based model with higher matched Clifford and T errors; distances and factories are selected by the estimator."
+        },
+        "gate-ns-e4": {
+          "label": "Nanosecond gates, lower physical error",
+          "description": "Headline case: paper's faster gate-based model with lower matched Clifford and T errors; distances and factories are selected by the estimator."
+        }
+      },
+      "figures": {
+        "logical_qubits": {
+          "value": 2740,
+          "unit": "count",
+          "source": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/results.json#/compiled_logical/num_qubits"
+        },
+        "t_count": {
+          "value": 544999300000,
+          "unit": "count",
+          "source": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/results.json#/compiled_logical/t_count"
+        },
+        "physical_qubits": {
+          "value": 1855720,
+          "unit": "count",
+          "source": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/results.json#/physical/3/physical_qubits"
+        },
+        "runtime_seconds": {
+          "value": 2798548.84,
+          "unit": "seconds",
+          "source": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/results.json#/physical/3/runtime_seconds"
+        },
+        "code_distance": {
+          "value": 17,
+          "unit": "count",
+          "source": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/results.json#/physical/3/code/distance"
+        }
+      },
+      "deviations_from_reported": [
+        {
+          "aspect": "Starting point",
+          "reported": "Rust chemistry implementation compiled to QIR and then costed",
+          "used": "Published rounded QIR counts from Appendix F supplied directly",
+          "why": "This isolates compilation and hardware costing without claiming an independent chemistry implementation."
+        },
+        {
+          "aspect": "Estimator version and interface",
+          "reported": "Historical Azure Quantum Resource Estimator",
+          "used": "Azure-compatible LogicalCounts.estimate interface packaged in the pinned QDK",
+          "why": "It exposes the paper's physical presets and equal error allocations directly. This is a different interface from the newer qdk.qre engine used in the reference notebook; that engine is outside this reproduction."
+        },
+        {
+          "aspect": "Input precision",
+          "reported": "Rounded counts in the paper, with exact historical trace not provided in this reproduction",
+          "used": "Appendix F counts exactly as printed",
+          "why": "The original unrounded trace has not been recovered. Counts are not adjusted to match the tables."
+        },
+        {
+          "aspect": "Runtime unit conversion",
+          "reported": "Headline runtime is given approximately in months",
+          "used": "A thirty-day month solely for converting the reported target to seconds",
+          "why": "The registry compares runtimes in seconds; the paper's original wording and the conversion convention remain explicit."
+        }
+      ],
+      "interpretation": {
+        "label": "consistent_with_caveats",
+        "statement": "The compiled qubit count, selected distances and factory counts agree with the published targets, and the physical estimates are close. This is a conditional check of the packaged Azure-compatible estimator from supplied counts, not independent chemistry reconstruction or validation of the newer QRE engine."
+      },
+      "notes": [
+        "Use compiled_logical for Table I comparisons. The logical block repeats supplied pre-compilation counts and must not be presented as independently reproduced chemistry.",
+        "Logical steps and the non-headline physical cases are presented in the narrative using pointers into results.json; reported baselines remain in claim.yaml with locators.",
+        "achieved_error is a conservative union bound including the allocated rotation-synthesis bound, not a measured or simulated failure probability.",
+        "All hardware times and errors follow Table II, with equal budget allocations. Majorana models and repeated sampling are outside scope."
+      ],
+      "results": {
+        "schema_version": "1.0",
+        "claim_id": "ruthenium-beverland-2022",
+        "reproduction_id": "qdk-counts-2026-11",
+        "generated_at": "2026-11-30T04:13:22+00:00",
+        "producer": {
+          "entrypoint": "notebook.ipynb",
+          "cell_tag": "results-export"
+        },
+        "tooling": {
+          "python": "3.10.22",
+          "packages": {
+            "qdk": "1.33.1",
+            "pandas": "2.3.3",
+            "jsonschema": "4.26.0"
+          }
+        },
+        "inputs": {
+          "published_logical_counts": {
+            "source_url": "https://arxiv.org/abs/2211.07629v1",
+            "locator": "Appendix F, Quantum chemistry (pre-PSSPC QIR counts)",
+            "counts": {
+              "num_qubits": 1318,
+              "t_count": 55300000,
+              "rotation_count": 206000000,
+              "rotation_depth": 205000000,
+              "ccz_count": 135000000000,
+              "ccix_count": 0,
+              "measurement_count": 1370000000,
+              "toffoli_count": 135000000000
+            }
+          }
+        },
+        "logical": {
+          "num_qubits": 1318,
+          "t_count": 55300000,
+          "rotation_count": 206000000,
+          "rotation_depth": 205000000,
+          "ccz_count": 135000000000,
+          "ccix_count": 0,
+          "measurement_count": 1370000000,
+          "toffoli_count": 135000000000
+        },
+        "compiled_logical": {
+          "num_qubits": 2740,
+          "logical_depth": 411551300000,
+          "t_count": 544999300000
+        },
+        "physical": [
+          {
+            "scenario_id": "gate-us-e3",
+            "architecture": {
+              "physical_error_rate": 0.001,
+              "t_gate_error_rate": 1e-06,
+              "gate_time_ns": 100000.0,
+              "measurement_time_ns": 100000.0
+            },
+            "code": {
+              "family": "surface",
+              "distance": 33,
+              "distance_source": "selected_by_tool",
+              "cycle_time_ns": 600000.0
+            },
+            "factories": "15 T factories; distances [27]",
+            "synthesis": "Azure-compatible PSSPC; achieved_error is a conservative failure union bound",
+            "physical_qubits": 6405120,
+            "compute_qubits": 5967720,
+            "factory_qubits": 437400,
+            "memory_qubits": 0,
+            "runtime_seconds": 8148715740.0,
+            "error_budget": 0.01,
+            "achieved_error": 0.004851551986433334
+          },
+          {
+            "scenario_id": "gate-us-e4",
+            "architecture": {
+              "physical_error_rate": 0.0001,
+              "t_gate_error_rate": 1e-06,
+              "gate_time_ns": 100000.0,
+              "measurement_time_ns": 100000.0
+            },
+            "code": {
+              "family": "surface",
+              "distance": 17,
+              "distance_source": "selected_by_tool",
+              "cycle_time_ns": 600000.0
+            },
+            "factories": "14 T factories; distances [13]",
+            "synthesis": "Azure-compatible PSSPC; achieved_error is a conservative failure union bound",
+            "physical_qubits": 1678360,
+            "compute_qubits": 1583720,
+            "factory_qubits": 94640,
+            "memory_qubits": 0,
+            "runtime_seconds": 4197823260.0,
+            "error_budget": 0.01,
+            "achieved_error": 0.0045470863346933335
+          },
+          {
+            "scenario_id": "gate-ns-e3",
+            "architecture": {
+              "physical_error_rate": 0.001,
+              "t_gate_error_rate": 0.001,
+              "gate_time_ns": 50.0,
+              "measurement_time_ns": 100.0
+            },
+            "code": {
+              "family": "surface",
+              "distance": 33,
+              "distance_source": "selected_by_tool",
+              "cycle_time_ns": 400.0
+            },
+            "factories": "17 T factories; distances [9, 27]",
+            "synthesis": "Azure-compatible PSSPC; achieved_error is a conservative failure union bound",
+            "physical_qubits": 6904080,
+            "compute_qubits": 5967720,
+            "factory_qubits": 936360,
+            "memory_qubits": 0,
+            "runtime_seconds": 5432477.16,
+            "error_budget": 0.01,
+            "achieved_error": 0.005026046850845577
+          },
+          {
+            "scenario_id": "gate-ns-e4",
+            "architecture": {
+              "physical_error_rate": 0.0001,
+              "t_gate_error_rate": 0.0001,
+              "gate_time_ns": 50.0,
+              "measurement_time_ns": 100.0
+            },
+            "code": {
+              "family": "surface",
+              "distance": 17,
+              "distance_source": "selected_by_tool",
+              "cycle_time_ns": 400.0
+            },
+            "factories": "17 T factories; distances [5, 13]",
+            "synthesis": "Azure-compatible PSSPC; achieved_error is a conservative failure union bound",
+            "physical_qubits": 1855720,
+            "compute_qubits": 1583720,
+            "factory_qubits": 272000,
+            "memory_qubits": 0,
+            "runtime_seconds": 2798548.84,
+            "error_budget": 0.01,
+            "achieved_error": 0.004528195782952602
+          }
+        ]
+      },
+      "run": {
+        "schema_version": "1.0",
+        "reproduction_id": "qdk-counts-2026-11",
+        "executed_at": "2026-11-30T04:13:26+00:00",
+        "executed_by": {
+          "name": "Mahnoor Khan",
+          "github": "mahnoor-k",
+          "automation": "Codex-assisted execution"
+        },
+        "host": {
+          "platform": "Windows-10-10.0.26200-SP0",
+          "machine": "AMD64"
+        },
+        "duration_seconds": 39.44,
+        "python": "3.10.22",
+        "lockfile": "requirements.lock.txt",
+        "entrypoint": "notebook.ipynb",
+        "entrypoint_sha256": "11b402fe9ac36fb3d0692ae9c444bf2d261c869763c8e63900b340157558cc34",
+        "results_sha256": "e0062b9cec9ffa213d25d5ac6e0958eacde6d8e13ba5d18b53c588853428d7e1",
+        "lockfile_sha256": "f336c2c8307f0fa476c279d87194085be993fe8e09f008b067983155b7ea4587",
+        "command": "C:\\Users\\mahno\\Documents\\Codex\\2026-11-16\\https-docs-google-com-document-d\\work\\ruthenium-step3\\.venv\\Scripts\\python.exe -m jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=3600 --ExecutePreprocessor.kernel_name=python3 --output executed.ipynb notebook.ipynb"
+      },
+      "artifacts": {
+        "code": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/notebook.ipynb",
+        "results": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/results.json",
+        "run": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/run.json",
+        "lockfile": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/requirements.lock.txt"
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "aspect": "logical_qubits",
+      "unit": "count",
+      "reported": 2740,
+      "reproduced": 2740,
+      "ratio": 1.0,
+      "reproduction_id": "qdk-counts-2026-11"
+    },
+    {
+      "aspect": "t_count",
+      "unit": "count",
+      "reported": 540000000000,
+      "reproduced": 544999300000,
+      "ratio": 1.0093,
+      "reproduction_id": "qdk-counts-2026-11"
+    },
+    {
+      "aspect": "physical_qubits",
+      "unit": "count",
+      "reported": 1900000,
+      "reproduced": 1855720,
+      "ratio": 0.9767,
+      "reproduction_id": "qdk-counts-2026-11"
+    },
+    {
+      "aspect": "runtime_seconds",
+      "unit": "seconds",
+      "reported": 2592000,
+      "reproduced": 2798548.84,
+      "ratio": 1.0797,
+      "reproduction_id": "qdk-counts-2026-11"
+    },
+    {
+      "aspect": "code_distance",
+      "unit": "count",
+      "reported": 17,
+      "reproduced": 17,
+      "ratio": 1.0,
+      "reproduction_id": "qdk-counts-2026-11"
+    }
+  ],
+  "provenance": {
+    "build": {
+      "tool": "qacclaims",
+      "tool_version": "0.1.0"
+    },
+    "sources": [
+      {
+        "path": "claims/ruthenium-beverland-2022/claim.yaml",
+        "sha256": "7cb054a903ea0fa6d7fbe0d6360e909d00e36a21f8aa0cfd7633fc1793b12836"
+      },
+      {
+        "path": "claims/ruthenium-beverland-2022/estimates/reported.yaml",
+        "sha256": "29e97573872f791f8c77f7a05d6ff4a5a5a805fa4fefd55dd0ce67f3ab390cfd"
+      },
+      {
+        "path": "claims/ruthenium-beverland-2022/estimates/reproduction-qdk-counts-2026-11.yaml",
+        "sha256": "633e092f965b420d722ac447232c321a067d3bd0d1f597dc904c5b2ba024ca30"
+      },
+      {
+        "path": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/results.json",
+        "sha256": "e0062b9cec9ffa213d25d5ac6e0958eacde6d8e13ba5d18b53c588853428d7e1"
+      },
+      {
+        "path": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/run.json",
+        "sha256": "4b70f96140e366b1702b5ec99275cba3283e9bbe167021b9badf3898935c3ad9"
+      },
+      {
+        "path": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/notebook.ipynb",
+        "sha256": "11b402fe9ac36fb3d0692ae9c444bf2d261c869763c8e63900b340157558cc34"
+      },
+      {
+        "path": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/requirements.lock.txt",
+        "sha256": "f336c2c8307f0fa476c279d87194085be993fe8e09f008b067983155b7ea4587"
+      },
+      {
+        "path": "claims/ruthenium-beverland-2022/narrative.md",
+        "sha256": "1d669382ccec6f8aba9ce4c670d1a5931b102cb6a1eee864361d6114a0877e1d"
+      }
+    ]
+  },
+  "narrative_markdown": "# Reproducing the ruthenium catalyst resource estimate\n\n*Mahnoor Khan and Stella, PlexTech. Prepared for review.*\n\n## The claim\n\n[Beverland et al.](https://arxiv.org/abs/2211.07629v1) estimate the energy of Complex XVIII of a ruthenium catalyst\nusing double-factorized qubitization. The precision target is\n0.001 Ha (Sec. III.1).\nTable I reports 2,740 compiled logical qubits,\nat least 4.1 × 10¹¹ logical steps and\n5.4 × 10¹¹ T states.\nThe headline Table IV case is Nanosecond, error 10^-4:\n1.9 million physical qubits for\n1.0 month.\n\n## What we did\n\nThe notebook passes the published Appendix F counts to the Azure-compatible estimator interface\nin QDK 1.33.1. It uses the Table II hardware models,\nsurface-code protection and the paper's equal error-budget allocation. Distances and factory\ncounts are selected by the estimator. No inputs were adjusted to force agreement.\n\nThis checks compilation and resource costing from supplied counts. We did not rebuild the\nchemistry circuit. It also does not test the newer `qdk.qre` engine used in the FeMoCo example.\n\n## Compiled resource comparison\n\n| Figure | Paper, Table I | Calculated from supplied counts |\n|---|---:|---:|\n| Logical qubits | 2,740 | 2,740 |\n| Minimum logical steps | 4.1 × 10¹¹ | 4.12 × 10¹¹ |\n| T states | 5.4 × 10¹¹ | 5.45 × 10¹¹ |\n\nThe `logical` block in the results contains the supplied pre-compilation counts;\nthe comparison above uses calculated `compiled_logical` values. Appendix F gives the\nT-state total more precisely as 5.44 × 10¹¹.\n\n## Physical resource comparison\n\nReported values below are from the gate-based quantum-chemistry rows of Table IV.\nCalculated values come directly from the executed notebook's results.\n\n| Hardware case | Paper qubits | Calculated qubits | Paper runtime | Calculated runtime |\n|---|---:|---:|---|---|\n| Microsecond, error 10^-3 | 6,400,000 | 6,405,120 | 260 years | 94313.8 days |\n| Microsecond, error 10^-4 | 1,600,000 | 1,678,360 | 130 years | 48585.9 days |\n| Nanosecond, error 10^-3 | 6,900,000 | 6,904,080 | 2.0 months | 62.9 days |\n| Nanosecond, error 10^-4 | 1,900,000 | 1,855,720 | 1.0 month | 32.4 days |\n\n| Hardware case | Paper distance | Selected distance | Paper factories | Selected factories |\n|---|---:|---:|---:|---|\n| Microsecond, error 10^-3 | 33 | 33 | 15 | 15 T factories; distances [27] |\n| Microsecond, error 10^-4 | 17 | 17 | 14 | 14 T factories; distances [13] |\n| Nanosecond, error 10^-3 | 33 | 33 | 17 | 17 T factories; distances [9, 27] |\n| Nanosecond, error 10^-4 | 17 | 17 | 17 | 17 T factories; distances [5, 13] |\n\nThe compiled qubit count, distances and factory counts match. Other counts and physical costs\nare close to the rounded targets. Small gaps remain; input rounding and estimator-version changes\nare possible contributors, but their individual effects have not been isolated.\n\nThe headline runtime ratio is 1.08×, using an\nexplicit thirty-day month to convert Table IV's approximate duration to seconds. That convention\ndoes not turn the paper's duration into an exact value. Appendix F instead describes\none month and one day and\n1.86 million qubits for this case.\n\n## Limits and rerunning\n\nThis does not independently verify the chemistry, state preparation, repeated-sampling overhead\nor classical intractability. The error value exported by the notebook is a conservative failure\nunion bound, including the allocated synthesis bound; it is not an observed failure rate.\n\nThe executed notebook and its final tagged export cell generate `results.json`.\n`run.json` records the operator and file checksums; `requirements.lock.txt` pins the environment.\nUse Python 3.10.22 and the pinned dependencies, then run\n`qacclaims execute` on the reproduction folder to check whether the saved results recur.\n"
+}
