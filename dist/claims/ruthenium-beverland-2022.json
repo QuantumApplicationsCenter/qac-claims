@@ -35,7 +35,7 @@
       "target_precision": {
         "value": 0.001,
         "unit": "hartree",
-        "locator": "Sec. III.1"
+        "locator": "Sec. III.A"
       }
     },
     "method": "Double-factorized qubitization and phase estimation; PSSPC compilation to the planar quantum ISA",
@@ -45,7 +45,7 @@
     "target_precision": {
       "value": 0.001,
       "unit": "hartree",
-      "locator": "Sec. III.1, quantum chemistry"
+      "locator": "Sec. III.A, quantum chemistry"
     },
     "total_error_budget": {
       "value": 0.01,
@@ -54,7 +54,7 @@
     },
     "budget_partition": {
       "value": "Equal allocations to logical errors, distillation and rotation synthesis",
-      "locator": "Appendix E, Eq. (10) and surrounding text"
+      "locator": "Appendix E, Eq. (E1) and surrounding text"
     },
     "logical_steps": {
       "value": 410000000000,
@@ -101,7 +101,7 @@
     },
     "compilation": {
       "value": "Parallel Synthesis Sequential Pauli Computation (PSSPC) with planar quantum ISA and surface-code error correction for gate-based qubits",
-      "locator": "Sec. III.2; Appendices B and D"
+      "locator": "Sec. III.B; Appendices B and D"
     },
     "reported_gate_us_e3_label": {
       "value": "Microsecond, error 10^-3",
@@ -245,13 +245,7 @@
   "review": {
     "prepared_by": [
       {
-        "name": "Mahnoor Khan",
-        "affiliation": "PlexTech",
-        "github": "mahnoor-k"
-      },
-      {
-        "name": "Stella",
-        "affiliation": "PlexTech"
+        "name": "mahnoor-k"
       }
     ],
     "reviewed_by": [],
@@ -407,7 +401,7 @@
         "schema_version": "1.0",
         "claim_id": "ruthenium-beverland-2022",
         "reproduction_id": "qdk-counts-2026-11",
-        "generated_at": "2026-11-30T04:13:22+00:00",
+        "generated_at": "2026-12-01T10:14:50+00:00",
         "producer": {
           "entrypoint": "notebook.ipynb",
           "cell_tag": "results-export"
@@ -474,7 +468,7 @@
             "memory_qubits": 0,
             "runtime_seconds": 8148715740.0,
             "error_budget": 0.01,
-            "achieved_error": 0.004851551986433334
+            "achieved_error": 0.004851551986
           },
           {
             "scenario_id": "gate-us-e4",
@@ -498,7 +492,7 @@
             "memory_qubits": 0,
             "runtime_seconds": 4197823260.0,
             "error_budget": 0.01,
-            "achieved_error": 0.0045470863346933335
+            "achieved_error": 0.004547086335
           },
           {
             "scenario_id": "gate-ns-e3",
@@ -522,7 +516,7 @@
             "memory_qubits": 0,
             "runtime_seconds": 5432477.16,
             "error_budget": 0.01,
-            "achieved_error": 0.005026046850845577
+            "achieved_error": 0.005026046851
           },
           {
             "scenario_id": "gate-ns-e4",
@@ -546,31 +540,30 @@
             "memory_qubits": 0,
             "runtime_seconds": 2798548.84,
             "error_budget": 0.01,
-            "achieved_error": 0.004528195782952602
+            "achieved_error": 0.004528195783
           }
         ]
       },
       "run": {
         "schema_version": "1.0",
         "reproduction_id": "qdk-counts-2026-11",
-        "executed_at": "2026-11-30T04:13:26+00:00",
+        "executed_at": "2026-12-01T10:14:51+00:00",
         "executed_by": {
-          "name": "Mahnoor Khan",
-          "github": "mahnoor-k",
-          "automation": "Codex-assisted execution"
+          "name": "mahnoor-k",
+          "github": "mahnoor-k"
         },
         "host": {
-          "platform": "Windows-10-10.0.26200-SP0",
-          "machine": "AMD64"
+          "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+          "machine": "x86_64"
         },
-        "duration_seconds": 39.44,
+        "duration_seconds": 11.22,
         "python": "3.10.22",
         "lockfile": "requirements.lock.txt",
         "entrypoint": "notebook.ipynb",
-        "entrypoint_sha256": "11b402fe9ac36fb3d0692ae9c444bf2d261c869763c8e63900b340157558cc34",
-        "results_sha256": "e0062b9cec9ffa213d25d5ac6e0958eacde6d8e13ba5d18b53c588853428d7e1",
+        "entrypoint_sha256": "8ba20bb828aeb79be659a135cd0a3e79d0487d95989a95b9dc4e0bb83de4e096",
+        "results_sha256": "eb6a06d08af6d1d88f77790a5ac969674773fd53bda70396abecca050faeab73",
         "lockfile_sha256": "f336c2c8307f0fa476c279d87194085be993fe8e09f008b067983155b7ea4587",
-        "command": "C:\\Users\\mahno\\Documents\\Codex\\2026-11-16\\https-docs-google-com-document-d\\work\\ruthenium-step3\\.venv\\Scripts\\python.exe -m jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=3600 --ExecutePreprocessor.kernel_name=python3 --output executed.ipynb notebook.ipynb"
+        "command": "python -m jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=3600 --ExecutePreprocessor.kernel_name=python3 --output executed.ipynb notebook.ipynb"
       },
       "artifacts": {
         "code": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/notebook.ipynb",
@@ -630,7 +623,7 @@
     "sources": [
       {
         "path": "claims/ruthenium-beverland-2022/claim.yaml",
-        "sha256": "7cb054a903ea0fa6d7fbe0d6360e909d00e36a21f8aa0cfd7633fc1793b12836"
+        "sha256": "a829dae63e4e9a040a34a8f0bf4c317056884bc72183eadfad18a191a211ef93"
       },
       {
         "path": "claims/ruthenium-beverland-2022/estimates/reported.yaml",
@@ -642,15 +635,15 @@
       },
       {
         "path": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/results.json",
-        "sha256": "e0062b9cec9ffa213d25d5ac6e0958eacde6d8e13ba5d18b53c588853428d7e1"
+        "sha256": "eb6a06d08af6d1d88f77790a5ac969674773fd53bda70396abecca050faeab73"
       },
       {
         "path": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/run.json",
-        "sha256": "4b70f96140e366b1702b5ec99275cba3283e9bbe167021b9badf3898935c3ad9"
+        "sha256": "344b8fd5734ce505c851537a270485b48762102699e35604a01748afa35cbcdf"
       },
       {
         "path": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/notebook.ipynb",
-        "sha256": "11b402fe9ac36fb3d0692ae9c444bf2d261c869763c8e63900b340157558cc34"
+        "sha256": "8ba20bb828aeb79be659a135cd0a3e79d0487d95989a95b9dc4e0bb83de4e096"
       },
       {
         "path": "claims/ruthenium-beverland-2022/reproductions/qdk-counts-2026-11/requirements.lock.txt",
@@ -658,9 +651,9 @@
       },
       {
         "path": "claims/ruthenium-beverland-2022/narrative.md",
-        "sha256": "1d669382ccec6f8aba9ce4c670d1a5931b102cb6a1eee864361d6114a0877e1d"
+        "sha256": "171f0edebecea6381208ce1dfe3e44a53c5b793bbf177cffc0218c4db4aaddb4"
       }
     ]
   },
-  "narrative_markdown": "# Reproducing the ruthenium catalyst resource estimate\n\n*Mahnoor Khan and Stella, PlexTech. Prepared for review.*\n\n## The claim\n\n[Beverland et al.](https://arxiv.org/abs/2211.07629v1) estimate the energy of Complex XVIII of a ruthenium catalyst\nusing double-factorized qubitization. The precision target is\n0.001 Ha (Sec. III.1).\nTable I reports 2,740 compiled logical qubits,\nat least 4.1 × 10¹¹ logical steps and\n5.4 × 10¹¹ T states.\nThe headline Table IV case is Nanosecond, error 10^-4:\n1.9 million physical qubits for\n1.0 month.\n\n## What we did\n\nThe notebook passes the published Appendix F counts to the Azure-compatible estimator interface\nin QDK 1.33.1. It uses the Table II hardware models,\nsurface-code protection and the paper's equal error-budget allocation. Distances and factory\ncounts are selected by the estimator. No inputs were adjusted to force agreement.\n\nThis checks compilation and resource costing from supplied counts. We did not rebuild the\nchemistry circuit. It also does not test the newer `qdk.qre` engine used in the FeMoCo example.\n\n## Compiled resource comparison\n\n| Figure | Paper, Table I | Calculated from supplied counts |\n|---|---:|---:|\n| Logical qubits | 2,740 | 2,740 |\n| Minimum logical steps | 4.1 × 10¹¹ | 4.12 × 10¹¹ |\n| T states | 5.4 × 10¹¹ | 5.45 × 10¹¹ |\n\nThe `logical` block in the results contains the supplied pre-compilation counts;\nthe comparison above uses calculated `compiled_logical` values. Appendix F gives the\nT-state total more precisely as 5.44 × 10¹¹.\n\n## Physical resource comparison\n\nReported values below are from the gate-based quantum-chemistry rows of Table IV.\nCalculated values come directly from the executed notebook's results.\n\n| Hardware case | Paper qubits | Calculated qubits | Paper runtime | Calculated runtime |\n|---|---:|---:|---|---|\n| Microsecond, error 10^-3 | 6,400,000 | 6,405,120 | 260 years | 94313.8 days |\n| Microsecond, error 10^-4 | 1,600,000 | 1,678,360 | 130 years | 48585.9 days |\n| Nanosecond, error 10^-3 | 6,900,000 | 6,904,080 | 2.0 months | 62.9 days |\n| Nanosecond, error 10^-4 | 1,900,000 | 1,855,720 | 1.0 month | 32.4 days |\n\n| Hardware case | Paper distance | Selected distance | Paper factories | Selected factories |\n|---|---:|---:|---:|---|\n| Microsecond, error 10^-3 | 33 | 33 | 15 | 15 T factories; distances [27] |\n| Microsecond, error 10^-4 | 17 | 17 | 14 | 14 T factories; distances [13] |\n| Nanosecond, error 10^-3 | 33 | 33 | 17 | 17 T factories; distances [9, 27] |\n| Nanosecond, error 10^-4 | 17 | 17 | 17 | 17 T factories; distances [5, 13] |\n\nThe compiled qubit count, distances and factory counts match. Other counts and physical costs\nare close to the rounded targets. Small gaps remain; input rounding and estimator-version changes\nare possible contributors, but their individual effects have not been isolated.\n\nThe headline runtime ratio is 1.08×, using an\nexplicit thirty-day month to convert Table IV's approximate duration to seconds. That convention\ndoes not turn the paper's duration into an exact value. Appendix F instead describes\none month and one day and\n1.86 million qubits for this case.\n\n## Limits and rerunning\n\nThis does not independently verify the chemistry, state preparation, repeated-sampling overhead\nor classical intractability. The error value exported by the notebook is a conservative failure\nunion bound, including the allocated synthesis bound; it is not an observed failure rate.\n\nThe executed notebook and its final tagged export cell generate `results.json`.\n`run.json` records the operator and file checksums; `requirements.lock.txt` pins the environment.\nUse Python 3.10.22 and the pinned dependencies, then run\n`qacclaims execute` on the reproduction folder to check whether the saved results recur.\n"
+  "narrative_markdown": "# Reproducing the ruthenium catalyst resource estimate\n\n*mahnoor-k*\n\n## The claim\n\n[Beverland et al.](https://arxiv.org/abs/2211.07629v1) estimate the energy of Complex XVIII of a ruthenium catalyst\nusing double-factorized qubitization. The precision target is\n0.001 Ha (Sec. III.A).\nTable I reports 2,740 compiled logical qubits,\nat least 4.1 × 10¹¹ logical steps and\n5.4 × 10¹¹ T states.\nThe headline Table IV case is Nanosecond, error 10^-4:\n1.9 million physical qubits for\n1.0 month.\n\n## What we did\n\nThe notebook passes the published Appendix F counts to the Azure-compatible estimator interface\nin QDK 1.33.1. It uses the Table II hardware models,\nsurface-code protection and the paper's equal error-budget allocation. Distances and factory\ncounts are selected by the estimator. No inputs were adjusted to force agreement.\n\nThis checks compilation and resource costing from supplied counts. We did not rebuild the\nchemistry circuit. It also does not test the newer `qdk.qre` engine used in the FeMoCo example.\n\n## Compiled resource comparison\n\n| Figure | Paper, Table I | Calculated from supplied counts |\n|---|---:|---:|\n| Logical qubits | 2,740 | 2,740 |\n| Minimum logical steps | 4.1 × 10¹¹ | 4.12 × 10¹¹ |\n| T states | 5.4 × 10¹¹ | 5.45 × 10¹¹ |\n\nThe `logical` block in the results contains the supplied pre-compilation counts;\nthe comparison above uses calculated `compiled_logical` values. Appendix F gives the\nT-state total more precisely as 5.44 × 10¹¹.\n\n## Physical resource comparison\n\nReported values below are from the gate-based quantum-chemistry rows of Table IV.\nCalculated values come directly from the executed notebook's results.\n\n| Hardware case | Paper qubits | Calculated qubits | Paper runtime | Calculated runtime |\n|---|---:|---:|---|---|\n| Microsecond, error 10^-3 | 6,400,000 | 6,405,120 | 260 years | 94313.8 days |\n| Microsecond, error 10^-4 | 1,600,000 | 1,678,360 | 130 years | 48585.9 days |\n| Nanosecond, error 10^-3 | 6,900,000 | 6,904,080 | 2.0 months | 62.9 days |\n| Nanosecond, error 10^-4 | 1,900,000 | 1,855,720 | 1.0 month | 32.4 days |\n\n| Hardware case | Paper distance | Selected distance | Paper factories | Selected factories |\n|---|---:|---:|---:|---|\n| Microsecond, error 10^-3 | 33 | 33 | 15 | 15 T factories; distances [27] |\n| Microsecond, error 10^-4 | 17 | 17 | 14 | 14 T factories; distances [13] |\n| Nanosecond, error 10^-3 | 33 | 33 | 17 | 17 T factories; distances [9, 27] |\n| Nanosecond, error 10^-4 | 17 | 17 | 17 | 17 T factories; distances [5, 13] |\n\nThe compiled qubit count, distances and factory counts match. Other counts and physical costs\nare close to the rounded targets. Small gaps remain; input rounding and estimator-version changes\nare possible contributors, but their individual effects have not been isolated.\n\nThe headline runtime ratio is 1.08×, using an\nexplicit thirty-day month to convert Table IV's approximate duration to seconds. That convention\ndoes not turn the paper's duration into an exact value. Appendix F instead describes\none month and one day and\n1.86 million qubits for this case.\n\n## Limits and rerunning\n\nThis does not independently verify the chemistry, state preparation, repeated-sampling overhead\nor classical intractability. The error value exported by the notebook is a conservative failure\nunion bound, including the allocated synthesis bound; it is not an observed failure rate.\n\nThe executed notebook and its final tagged export cell generate `results.json`.\n`run.json` records the operator and file checksums; `requirements.lock.txt` pins the environment.\nUse Python 3.10.22 and the pinned dependencies, then run\n`qacclaims execute` on the reproduction folder to check whether the saved results recur.\n"
 }

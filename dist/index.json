@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T06:48:55+00:00",
+  "generated_at": "2026-12-01T10:15:07+00:00",
   "build": {
     "tool": "qacclaims",
     "tool_version": "0.1.0"
@@ -32,7 +32,7 @@
       "publication_status": "review",
       "reproduction_status": "partially_reproduced",
       "path": "claims/ruthenium-beverland-2022.json",
-      "sha256": "3a1c8be8ac88fa997ccbb39bebe9278fd8db875d3d07dfac3343971fbbfa6427"
+      "sha256": "431ae5c44636fa05afd8b3559b396ee406ce05004d90d8973553a7b8e0fcefad"
     }
   ]
 }

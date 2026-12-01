@@ -36,7 +36,7 @@ assertion:
     target_precision:
       value: 0.001
       unit: hartree
-      locator: Sec. III.1
+      locator: Sec. III.A
   method: Double-factorized qubitization and phase estimation; PSSPC compilation to the planar quantum
     ISA
   architecture_assumed: Gate-based physical qubits, surface-code protection and T-state distillation;
@@ -45,14 +45,14 @@ assumptions_as_reported:
   target_precision:
     value: 0.001
     unit: hartree
-    locator: Sec. III.1, quantum chemistry
+    locator: Sec. III.A, quantum chemistry
   total_error_budget:
     value: 0.01
     unit: dimensionless
     locator: Appendix F, Quantum chemistry
   budget_partition:
     value: Equal allocations to logical errors, distillation and rotation synthesis
-    locator: Appendix E, Eq. (10) and surrounding text
+    locator: Appendix E, Eq. (E1) and surrounding text
   logical_steps:
     value: 410000000000
     unit: count
@@ -93,7 +93,7 @@ assumptions_as_reported:
   compilation:
     value: Parallel Synthesis Sequential Pauli Computation (PSSPC) with planar quantum ISA and surface-code
       error correction for gate-based qubits
-    locator: Sec. III.2; Appendices B and D
+    locator: Sec. III.B; Appendices B and D
   reported_gate_us_e3_label:
     value: Microsecond, error 10^-3
     locator: Table IV, quantum chemistry, Microsecond, error 10^-3 gate-based row
@@ -211,11 +211,7 @@ assessment:
     reproduction.
 review:
   prepared_by:
-  - name: Mahnoor Khan
-    affiliation: PlexTech
-    github: mahnoor-k
-  - name: Stella
-    affiliation: PlexTech
+  - name: mahnoor-k
   reviewed_by: []
   approved_by: []
   information_cutoff: '2026-11-26'

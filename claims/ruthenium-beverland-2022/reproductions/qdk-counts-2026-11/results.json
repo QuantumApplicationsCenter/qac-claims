@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "claim_id": "ruthenium-beverland-2022",
   "reproduction_id": "qdk-counts-2026-11",
-  "generated_at": "2026-11-30T04:13:22+00:00",
+  "generated_at": "2026-12-01T10:14:50+00:00",
   "producer": {
     "entrypoint": "notebook.ipynb",
     "cell_tag": "results-export"
@@ -69,7 +69,7 @@
       "memory_qubits": 0,
       "runtime_seconds": 8148715740.0,
       "error_budget": 0.01,
-      "achieved_error": 0.004851551986433334
+      "achieved_error": 0.004851551986
     },
     {
       "scenario_id": "gate-us-e4",
@@ -93,7 +93,7 @@
       "memory_qubits": 0,
       "runtime_seconds": 4197823260.0,
       "error_budget": 0.01,
-      "achieved_error": 0.0045470863346933335
+      "achieved_error": 0.004547086335
     },
     {
       "scenario_id": "gate-ns-e3",
@@ -117,7 +117,7 @@
       "memory_qubits": 0,
       "runtime_seconds": 5432477.16,
       "error_budget": 0.01,
-      "achieved_error": 0.005026046850845577
+      "achieved_error": 0.005026046851
     },
     {
       "scenario_id": "gate-ns-e4",
@@ -141,7 +141,7 @@
       "memory_qubits": 0,
       "runtime_seconds": 2798548.84,
       "error_budget": 0.01,
-      "achieved_error": 0.004528195782952602
+      "achieved_error": 0.004528195783
     }
   ]
 }

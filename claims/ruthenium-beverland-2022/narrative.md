@@ -1,12 +1,12 @@
 # Reproducing the ruthenium catalyst resource estimate
 
-*Mahnoor Khan and Stella, PlexTech. Prepared for review.*
+*mahnoor-k*
 
 ## The claim
 
 [Beverland et al.]({{ source.url }}) estimate the energy of Complex XVIII of a ruthenium catalyst
 using double-factorized qubitization. The precision target is
-{{ assertion.workload.target_precision.value | g }} Ha (Sec. III.1).
+{{ assertion.workload.target_precision.value | g }} Ha (Sec. III.A).
 Table I reports {{ reported.figures.logical_qubits.value | n }} compiled logical qubits,
 at least {{ assumptions_as_reported.logical_steps.value | sci }} logical steps and
 {{ reported.figures.t_count.value | sci }} T states.
