@@ -1,0 +1,69 @@
+schema_version: '1.0'
+kind: reproduction
+claim_id: ruthenium-beverland-2022
+reproduction_id: qdk-counts-2026-11
+results_file: reproductions/qdk-counts-2026-11/results.json
+tool:
+  name: QDK Azure-compatible resource estimator
+  role: Compile supplied Appendix F counts with PSSPC and cost the resulting application using the packaged
+    Azure-compatible estimator interface; do not rebuild the chemistry circuit.
+  url: https://github.com/microsoft/qdk
+headline_scenario: gate-ns-e4
+figure_map:
+  logical_qubits: '#/compiled_logical/num_qubits'
+  t_count: '#/compiled_logical/t_count'
+  physical_qubits: '#/physical/3/physical_qubits'
+  runtime_seconds: '#/physical/3/runtime_seconds'
+  code_distance: '#/physical/3/code/distance'
+scenarios:
+  gate-us-e3:
+    label: Microsecond gates, higher Clifford error
+    description: Paper's slower gate-based model with higher Clifford error and improved T-gate fidelity;
+      distances and factories are selected by the estimator.
+  gate-us-e4:
+    label: Microsecond gates, lower Clifford error
+    description: Paper's slower gate-based model with lower Clifford error and improved T-gate fidelity;
+      distances and factories are selected by the estimator.
+  gate-ns-e3:
+    label: Nanosecond gates, higher physical error
+    description: Paper's faster gate-based model with higher matched Clifford and T errors; distances
+      and factories are selected by the estimator.
+  gate-ns-e4:
+    label: Nanosecond gates, lower physical error
+    description: 'Headline case: paper''s faster gate-based model with lower matched Clifford and T errors;
+      distances and factories are selected by the estimator.'
+deviations_from_reported:
+- aspect: Starting point
+  reported: Rust chemistry implementation compiled to QIR and then costed
+  used: Published rounded QIR counts from Appendix F supplied directly
+  why: This isolates compilation and hardware costing without claiming an independent chemistry implementation.
+- aspect: Estimator version and interface
+  reported: Historical Azure Quantum Resource Estimator
+  used: Azure-compatible LogicalCounts.estimate interface packaged in the pinned QDK
+  why: It exposes the paper's physical presets and equal error allocations directly. This is a different
+    interface from the newer qdk.qre engine used in the reference notebook; that engine is outside this
+    reproduction.
+- aspect: Input precision
+  reported: Rounded counts in the paper, with exact historical trace not provided in this reproduction
+  used: Appendix F counts exactly as printed
+  why: The original unrounded trace has not been recovered. Counts are not adjusted to match the tables.
+- aspect: Runtime unit conversion
+  reported: Headline runtime is given approximately in months
+  used: A thirty-day month solely for converting the reported target to seconds
+  why: The registry compares runtimes in seconds; the paper's original wording and the conversion convention
+    remain explicit.
+interpretation:
+  label: consistent_with_caveats
+  statement: The compiled qubit count, selected distances and factory counts agree with the published
+    targets, and the physical estimates are close. This is a conditional check of the packaged Azure-compatible
+    estimator from supplied counts, not independent chemistry reconstruction or validation of the newer
+    QRE engine.
+notes:
+- Use compiled_logical for Table I comparisons. The logical block repeats supplied pre-compilation counts
+  and must not be presented as independently reproduced chemistry.
+- Logical steps and the non-headline physical cases are presented in the narrative using pointers into
+  results.json; reported baselines remain in claim.yaml with locators.
+- achieved_error is a conservative union bound including the allocated rotation-synthesis bound, not a
+  measured or simulated failure probability.
+- All hardware times and errors follow Table II, with equal budget allocations. Majorana models and repeated
+  sampling are outside scope.

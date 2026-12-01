@@ -1,0 +1,36 @@
+schema_version: '1.0'
+kind: reported
+claim_id: ruthenium-beverland-2022
+figures:
+  logical_qubits:
+    value: 2740
+    unit: count
+    locator: Table I, quantum chemistry row
+  t_count:
+    value: 540000000000
+    unit: count
+    locator: Table I, quantum chemistry row
+    qualifier: rounded
+  physical_qubits:
+    value: 1900000
+    unit: count
+    locator: Table IV, quantum chemistry, (ns, 10^-4) gate-based row
+    qualifier: rounded
+  runtime_seconds:
+    value: 2592000
+    unit: seconds
+    locator: Table IV, quantum chemistry, (ns, 10^-4) gate-based row
+    qualifier: approximate
+    note: Reported as 1.0 month. Converted using a 30-day month solely for comparison; this is not a source-reported
+      exact duration.
+  code_distance:
+    value: 17
+    unit: count
+    locator: Table IV, quantum chemistry, (ns, 10^-4) gate-based row
+notes:
+- Headline physical figures use the nanosecond gate-based model with Clifford and T error rates of 10^-4.
+- Other gate-based reported figures, factory counts and logical steps are stored with locators in claim.yaml
+  assumptions_as_reported because the current estimate schema has a single headline figure per aspect.
+- Appendix F reports 5.44 x 10^11 T states, 1.86 million physical qubits and one month and one day for
+  the detailed nanosecond/10^-4 example. These are recorded separately from the rounded Table I and IV
+  targets.

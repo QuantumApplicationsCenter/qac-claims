@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "reproduction_id": "qdk-counts-2026-11",
+  "executed_at": "2026-12-01T10:14:51+00:00",
+  "executed_by": {
+    "name": "mahnoor-k",
+    "github": "mahnoor-k"
+  },
+  "host": {
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "machine": "x86_64"
+  },
+  "duration_seconds": 11.22,
+  "python": "3.10.22",
+  "lockfile": "requirements.lock.txt",
+  "entrypoint": "notebook.ipynb",
+  "entrypoint_sha256": "8ba20bb828aeb79be659a135cd0a3e79d0487d95989a95b9dc4e0bb83de4e096",
+  "results_sha256": "eb6a06d08af6d1d88f77790a5ac969674773fd53bda70396abecca050faeab73",
+  "lockfile_sha256": "f336c2c8307f0fa476c279d87194085be993fe8e09f008b067983155b7ea4587",
+  "command": "python -m jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=3600 --ExecutePreprocessor.kernel_name=python3 --output executed.ipynb notebook.ipynb"
+}

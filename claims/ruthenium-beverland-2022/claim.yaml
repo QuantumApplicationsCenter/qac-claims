@@ -1,0 +1,226 @@
+schema_version: '1.0'
+id: ruthenium-beverland-2022
+title: Ruthenium catalyst resource estimate via double-factorized qubitization (Beverland et al., 2022)
+short_title: Ruthenium resource estimate (Beverland 2022)
+headline: A ruthenium catalyst energy calculation could require about 1.9 million physical qubits running
+  for about a month under the paper's faster, lower-error gate-based model.
+claim_type: literature_resource_estimate
+domain: quantum_chemistry
+taxonomy: application
+source:
+  type: preprint
+  title: Assessing requirements to scale to practical quantum advantage
+  authors:
+  - M. E. Beverland
+  - P. Murali
+  - M. Troyer
+  - K. M. Svore
+  - T. Hoefler
+  - V. Kliuchnikov
+  - G. H. Low
+  - M. Soeken
+  - A. Sundaram
+  - A. Vaschillo
+  author_list_complete: true
+  year: 2022
+  arxiv: 2211.07629v1
+  url: https://arxiv.org/abs/2211.07629v1
+assertion:
+  what_is_claimed: The energy of Complex XVIII of a ruthenium carbon-fixation catalyst can be estimated
+    to 1 mHa using double-factorized qubitization. Table I gives 2740 logical qubits, at least 4.1e11
+    logical steps and 5.4e11 T states. Table IV gives physical costs under different hardware models;
+    the headline uses the gate-based nanosecond/10^-4 case.
+  workload:
+    system: Ruthenium carbon-fixation catalyst, Complex XVIII
+    target_observable: energy
+    target_precision:
+      value: 0.001
+      unit: hartree
+      locator: Sec. III.A
+  method: Double-factorized qubitization and phase estimation; PSSPC compilation to the planar quantum
+    ISA
+  architecture_assumed: Gate-based physical qubits, surface-code protection and T-state distillation;
+    four timing/error scenarios from Table II
+assumptions_as_reported:
+  target_precision:
+    value: 0.001
+    unit: hartree
+    locator: Sec. III.A, quantum chemistry
+  total_error_budget:
+    value: 0.01
+    unit: dimensionless
+    locator: Appendix F, Quantum chemistry
+  budget_partition:
+    value: Equal allocations to logical errors, distillation and rotation synthesis
+    locator: Appendix E, Eq. (E1) and surrounding text
+  logical_steps:
+    value: 410000000000
+    unit: count
+    locator: Table I, quantum chemistry row
+    qualifier: lower_bound
+    note: Rounded minimum logical time steps, C_min.
+  appendix_f_t_states:
+    value: 544000000000
+    unit: count
+    locator: Appendix F, Quantum chemistry
+    qualifier: rounded
+  appendix_f_physical_qubits:
+    value: 1860000
+    unit: count
+    locator: Appendix F, Quantum chemistry, (ns, 10^-4) example
+    qualifier: rounded
+  appendix_f_runtime:
+    value: one month and one day
+    locator: Appendix F, Quantum chemistry, (ns, 10^-4) example
+  qir_counts:
+    value: 1318 qubits; 5.53e7 T gates; 2.06e8 rotations; rotation depth 2.05e8; 1.35e11 Toffolis; 1.37e9
+      measurements
+    locator: Appendix F, Quantum chemistry
+  microsecond_hardware:
+    value: 100 microsecond gates and measurements; Clifford errors 10^-3 or 10^-4; non-Clifford errors
+      10^-6
+    locator: Table II, first two gate-based rows
+  nanosecond_hardware:
+    value: 50 ns gates and 100 ns measurements; Clifford and non-Clifford errors both 10^-3 or both 10^-4
+    locator: Table II, nanosecond gate-based rows
+  noise_and_control:
+    value: Uniform independent physical and logical noise; efficient classical processing; negligible
+      synthesis transport overhead; smooth T-state consumption
+    locator: Appendix G
+  sampling_scope:
+    value: Costs for executing the algorithm; repeated sampling is not included
+    locator: Appendix F, opening paragraphs
+  compilation:
+    value: Parallel Synthesis Sequential Pauli Computation (PSSPC) with planar quantum ISA and surface-code
+      error correction for gate-based qubits
+    locator: Sec. III.B; Appendices B and D
+  reported_gate_us_e3_label:
+    value: Microsecond, error 10^-3
+    locator: Table IV, quantum chemistry, Microsecond, error 10^-3 gate-based row
+  reported_gate_us_e3_physical_qubits:
+    value: 6400000
+    unit: count
+    locator: Table IV, quantum chemistry, Microsecond, error 10^-3 gate-based row
+    qualifier: rounded
+  reported_gate_us_e3_code_distance:
+    value: 33
+    unit: count
+    locator: Table IV, quantum chemistry, Microsecond, error 10^-3 gate-based row
+  reported_gate_us_e3_factories:
+    value: 15
+    unit: count
+    locator: Table IV, quantum chemistry, Microsecond, error 10^-3 gate-based row
+  reported_gate_us_e3_runtime:
+    value: 260 years
+    locator: Table IV, quantum chemistry, Microsecond, error 10^-3 gate-based row
+  reported_gate_us_e4_label:
+    value: Microsecond, error 10^-4
+    locator: Table IV, quantum chemistry, Microsecond, error 10^-4 gate-based row
+  reported_gate_us_e4_physical_qubits:
+    value: 1600000
+    unit: count
+    locator: Table IV, quantum chemistry, Microsecond, error 10^-4 gate-based row
+    qualifier: rounded
+  reported_gate_us_e4_code_distance:
+    value: 17
+    unit: count
+    locator: Table IV, quantum chemistry, Microsecond, error 10^-4 gate-based row
+  reported_gate_us_e4_factories:
+    value: 14
+    unit: count
+    locator: Table IV, quantum chemistry, Microsecond, error 10^-4 gate-based row
+  reported_gate_us_e4_runtime:
+    value: 130 years
+    locator: Table IV, quantum chemistry, Microsecond, error 10^-4 gate-based row
+  reported_gate_ns_e3_label:
+    value: Nanosecond, error 10^-3
+    locator: Table IV, quantum chemistry, Nanosecond, error 10^-3 gate-based row
+  reported_gate_ns_e3_physical_qubits:
+    value: 6900000
+    unit: count
+    locator: Table IV, quantum chemistry, Nanosecond, error 10^-3 gate-based row
+    qualifier: rounded
+  reported_gate_ns_e3_code_distance:
+    value: 33
+    unit: count
+    locator: Table IV, quantum chemistry, Nanosecond, error 10^-3 gate-based row
+  reported_gate_ns_e3_factories:
+    value: 17
+    unit: count
+    locator: Table IV, quantum chemistry, Nanosecond, error 10^-3 gate-based row
+  reported_gate_ns_e3_runtime:
+    value: 2.0 months
+    locator: Table IV, quantum chemistry, Nanosecond, error 10^-3 gate-based row
+  reported_gate_ns_e4_label:
+    value: Nanosecond, error 10^-4
+    locator: Table IV, quantum chemistry, Nanosecond, error 10^-4 gate-based row
+  reported_gate_ns_e4_physical_qubits:
+    value: 1900000
+    unit: count
+    locator: Table IV, quantum chemistry, Nanosecond, error 10^-4 gate-based row
+    qualifier: rounded
+  reported_gate_ns_e4_code_distance:
+    value: 17
+    unit: count
+    locator: Table IV, quantum chemistry, Nanosecond, error 10^-4 gate-based row
+  reported_gate_ns_e4_factories:
+    value: 17
+    unit: count
+    locator: Table IV, quantum chemistry, Nanosecond, error 10^-4 gate-based row
+  reported_gate_ns_e4_runtime:
+    value: 1.0 month
+    locator: Table IV, quantum chemistry, Nanosecond, error 10^-4 gate-based row
+assessment:
+  reproduction_status: partially_reproduced
+  summary_plain: Using the published pre-compilation counts, the packaged estimator calculates {{ reproductions.0.figures.logical_qubits.value
+    | n }} compiled logical qubits and {{ reproductions.0.figures.t_count.value | sci }} T states. The
+    headline hardware case needs {{ reproductions.0.figures.physical_qubits.value | million }} physical
+    qubits and {{ reproductions.0.figures.runtime_seconds.value | hours }}. This checks the Azure-compatible
+    QDK interface; it does not rebuild the chemistry circuit or test the newer QRE engine.
+  what_this_shows:
+  - The packaged estimator reproduces the compiled qubit count and selects the reported code distances
+    and T-factory counts in every tested gate-based scenario.
+  - Physical costs and compiled counts are close to the published rounded targets when the paper's pre-compilation
+    counts are supplied.
+  what_this_does_not_show:
+  - The molecular integrals, factorization and pre-compilation gate counts were not independently rebuilt.
+  - The newer qdk.qre engine and Majorana scenarios were not tested.
+  - This does not establish chemical accuracy, state-preparation success, repeated-sampling cost or current
+    classical intractability.
+  findings:
+  - aspect: logical_qubits
+    verdict: matches
+    note: Post-PSSPC qubit count matches Table I; input circuit width is a separate supplied quantity.
+  - aspect: t_count
+    verdict: within_factor
+    note: Compiled T-state count is close to the rounded Table I value; raw T gates are not the comparison
+      target.
+  - aspect: physical_qubits
+    verdict: within_factor
+    note: All tested gate-based qubit totals are close to the Table IV targets; small gaps remain and
+      their causes are not fully isolated.
+  - aspect: runtime_seconds
+    verdict: within_factor
+    note: Runtime is close to the approximate reported duration. The headline numeric ratio uses an explicitly
+      declared month-to-seconds convention.
+  - aspect: code_distance
+    verdict: matches
+    note: The estimator selects the reported distance in each gate-based case; it is not imposed.
+  classical_status: unknown
+  classical_status_note: No assessment of current classical solvability was performed in this resource-costing
+    reproduction.
+review:
+  prepared_by:
+  - name: mahnoor-k
+  reviewed_by: []
+  approved_by: []
+  information_cutoff: '2026-11-26'
+publication:
+  status: review
+links:
+- label: Source paper
+  url: https://arxiv.org/abs/2211.07629v1
+- label: Issue
+  url: https://github.com/QuantumApplicationsCenter/qac-claims/issues/6
+- label: QDK estimator source
+  url: https://github.com/microsoft/qdk

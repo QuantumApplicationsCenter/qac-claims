@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-06T18:20:33+00:00",
+  "generated_at": "2026-12-01T10:15:07+00:00",
   "build": {
     "tool": "qacclaims",
     "tool_version": "0.1.0"
@@ -19,6 +19,20 @@
       "reproduction_status": "partially_reproduced",
       "path": "claims/femoco-low-2025.json",
       "sha256": "9bda45e141717900e95a186f72a6f02b7f5e7c415ffa4e0efcbe17d147410333"
+    },
+    {
+      "id": "ruthenium-beverland-2022",
+      "title": "Ruthenium catalyst resource estimate via double-factorized qubitization (Beverland et al., 2022)",
+      "short_title": "Ruthenium resource estimate (Beverland 2022)",
+      "headline": "A ruthenium catalyst energy calculation could require about 1.9 million physical qubits running for about a month under the paper's faster, lower-error gate-based model.",
+      "domain": "quantum_chemistry",
+      "taxonomy": "application",
+      "claim_type": "literature_resource_estimate",
+      "year": 2022,
+      "publication_status": "review",
+      "reproduction_status": "partially_reproduced",
+      "path": "claims/ruthenium-beverland-2022.json",
+      "sha256": "431ae5c44636fa05afd8b3559b396ee406ce05004d90d8973553a7b8e0fcefad"
     }
   ]
 }
