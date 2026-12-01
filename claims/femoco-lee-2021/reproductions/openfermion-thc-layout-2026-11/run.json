@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "reproduction_id": "openfermion-thc-layout-2026-11",
+  "executed_at": "2026-12-01T10:14:54+00:00",
+  "executed_by": {
+    "name": "mahnoor-k",
+    "github": "mahnoor-k"
+  },
+  "host": {
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "machine": "x86_64"
+  },
+  "duration_seconds": 14.14,
+  "python": "3.10.22",
+  "lockfile": "requirements.lock.txt",
+  "entrypoint": "notebook.ipynb",
+  "entrypoint_sha256": "900f641b9be65ac4096453c6a102a4086981c02be335565ecd344c898afa614b",
+  "results_sha256": "72fe3525e2f41b86160f98ec151d801b2b74572bc1957326c52eeabf6ab61d19",
+  "lockfile_sha256": "f29a9a0391c1d9700a34cbe999c346a25d9e0bddb71584f72f48aa03cceae7ea",
+  "command": "python -m jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=3600 --ExecutePreprocessor.kernel_name=python3 --output executed.ipynb notebook.ipynb"
+}
