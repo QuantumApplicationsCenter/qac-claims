@@ -193,8 +193,7 @@ assessment:
   - The published THC inputs reproduce the analytic logical counts closely in OpenFermion.
   - The half-angle-loading subroutine schedule independently generates the layout operation count and live-qubit
     profile from the algorithm inputs.
-  - The published floorplan and cited factory/reliability model, evaluated through a custom QDK resource ISA, agree
-    closely with the rounded primary hardware claims.
+  - The paper's floorplan and code distances determine the physical-qubit total. The stage schedule supplies the runtime estimate.
   what_this_does_not_show:
   - No chemical energy, tensor approximation accuracy, initial-state overlap, or quantum advantage is independently
     established.
@@ -212,9 +211,8 @@ assessment:
     verdict: within_factor
     note: Analytic count agrees closely with the rounded Table IV figure; layout count is kept separate.
   - aspect: physical_qubits
-    verdict: within_factor
-    note: Main CCZ-layout resource model uses the published footprint and cited factory dimensions; it agrees closely
-      with the rounded physical count, conditional on that geometry.
+    verdict: not_compared
+    note: The paper supplies the floorplan and code distances. The calculation checks the physical-qubit arithmetic.
   - aspect: runtime_seconds
     verdict: within_factor
     note: Half-angle stage schedule and the independently calculated factory tick give a runtime close to the primary
@@ -226,10 +224,7 @@ assessment:
   classical_status_note: Current classical solvability at the stated accuracy has not been assessed in this reproduction.
 review:
   prepared_by:
-  - name: Mahnoor Khan
-    affiliation: PlexTech, UC Berkeley
-  - name: Stella Zhao
-    affiliation: PlexTech, UC Berkeley
+  - name: mahnoor-k
   reviewed_by: []
   approved_by: []
   information_cutoff: '2026-11-17'

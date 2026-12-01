@@ -2,7 +2,7 @@
 
 # Reproducing the FeMoCo THC resource model of Lee et al.
 
-*Mahnoor and Stella, PlexTech (UC Berkeley). Draft for QAC review.*
+*mahnoor-k*
 
 ## The claim
 
@@ -71,9 +71,8 @@ we retain that textual ambiguity without adjusting inputs to match it.
 
 ## What this establishes and what it does not
 
-This is a resource-level reconstruction conditional on the paper's floorplan, distances
-and error model. It reproduces the primary rounded resource figures closely and improves
-substantially on the earlier aggregate serial-Toffoli proxy. The earlier exploratory version is archived outside the submission.
+The notebook takes the floorplan and code distances from Fig. 10 and p. 31.
+The physical-qubit total checks the paper's footprint arithmetic. We compare runtime using the layout schedule.
 
 The calculation is not QDK Chemistry compiling a full gate-level THC circuit. QDK evaluates
 our cited subroutine macro costs; it does not independently verify them. We do not prove
@@ -85,7 +84,7 @@ Physical agreement therefore must not be described as experimental validation or
 ## Reproducing the calculation
 
 Python 3.10.22 and exact package versions are recorded with the executed
-notebook. The recorded run took 29 seconds on its recorded host.
+notebook. The recorded run took 14 seconds on its recorded host.
 With that environment activated:
 
 ```bash

@@ -56,9 +56,8 @@ deviations_from_reported:
   why: These are not resolved by the stage-cost schedule and are left explicit rather than invented.
 interpretation:
   label: consistent_with_caveats
-  statement: The logical counts and the reconstructed primary physical resource model agree closely with the reported
-    figures. Physical agreement is conditional on the published floorplan, imposed distances and referenced phenomenological
-    error formulas; it is not independent gate-level compilation or proof of layout feasibility.
+  statement: The logical counts and layout runtime are comparable to the reported figures. The physical-qubit
+    total follows from the paper's floorplan and code distances.
 notes:
 - Primary logical counts describe the table implementation; physical scenarios use the separate half-angle layout
   counts in results.json#/layout.

@@ -34,4 +34,3 @@ notes:
   implementations.
 - The 6.7 billion layout Toffolis and Li table-row targets are retained with locators under assumptions_as_reported
   because the schema has one primary value per figure.
-- 'No direct physical comparison is mapped: the QDK scenario does not reconstruct the layout.'

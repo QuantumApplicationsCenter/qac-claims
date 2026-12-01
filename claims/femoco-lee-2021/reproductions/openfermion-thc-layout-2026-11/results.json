@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "claim_id": "femoco-lee-2021",
   "reproduction_id": "openfermion-thc-layout-2026-11",
-  "generated_at": "2026-11-23T05:34:31+00:00",
+  "generated_at": "2026-12-01T10:14:51+00:00",
   "producer": {
     "entrypoint": "notebook.ipynb",
     "cell_tag": "results-export"
